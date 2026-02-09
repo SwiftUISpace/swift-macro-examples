@@ -11,7 +11,6 @@ public struct AddAsyncMacro: PeerMacro {
     providingPeersOf declaration: Declaration,
     in context: Context
   ) throws -> [DeclSyntax] {
-  
     // Only on functions at the moment.
     guard let funcDecl = declaration.as(FunctionDeclSyntax.self) else {
       throw CustomError.message("@addAsync only works on functions")

@@ -1,6 +1,7 @@
 
 import MacroExamplesLib
 import Foundation
+import Observation
 
 let x = 1
 let y = 2

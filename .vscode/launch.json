@@ -1,0 +1,28 @@
+{
+    "configurations": [
+        {
+            "type": "lldb",
+            "request": "launch",
+            "sourceLanguages": [
+                "swift"
+            ],
+            "name": "Debug MacroExamples",
+            "program": "${workspaceFolder:swift-macro-examples}/.build/debug/MacroExamples",
+            "args": [],
+            "cwd": "${workspaceFolder:swift-macro-examples}",
+            "preLaunchTask": "swift: Build Debug MacroExamples"
+        },
+        {
+            "type": "lldb",
+            "request": "launch",
+            "sourceLanguages": [
+                "swift"
+            ],
+            "name": "Release MacroExamples",
+            "program": "${workspaceFolder:swift-macro-examples}/.build/release/MacroExamples",
+            "args": [],
+            "cwd": "${workspaceFolder:swift-macro-examples}",
+            "preLaunchTask": "swift: Build Release MacroExamples"
+        }
+    ]
+}
